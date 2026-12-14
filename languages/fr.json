@@ -1,0 +1,62 @@
+{
+  "tokenActionHud": {
+    "nephilim2e": {
+      "tabs": {
+        "pentacle": "Pentacle",
+        "competences": "Compétences",
+        "combat": "Combat",
+        "occulte": "Occulte",
+        "equipement": "Équipement",
+        "utility": "Utilitaires"
+      },
+      "groups": {
+        "kaElements": "Ka & Pentacle",
+        "caracteristiques": "Caractéristiques",
+        "sauvegardes": "Sauvegardes (1d20)",
+        "ressources": "Dés de Ressources",
+        "favoris": "Favoris ★",
+        "competencesHumain": "Compétences PNJ",
+        "armes": "Armes",
+        "armures": "Armures & Protections",
+        "defense": "Défense & Santé",
+        "cerclesOccultes": "Cercles Occultes",
+        "sortileges": "Magie — Sortilèges",
+        "invocations": "Kabbale — Invocations",
+        "formules": "Alchimie — Formules",
+        "incarnations": "Incarnations passées",
+        "equipements": "Équipements & Focus",
+        "outilsNephilim": "Outils Nephilim",
+        "activeEffects": "Effets actifs",
+        "utility": "Combat & Token"
+      },
+      "actions": {
+        "initiative": "Initiative",
+        "endTurn": "Fin du tour",
+        "toggleVisibility": "Visibilité",
+        "resistanceDouleur": "Résistance douleur",
+        "resoudreDommages": "Résoudre dommages",
+        "resetAlchimieJour": "Nouveau jour (Alchimie)",
+        "tableUniverselle": "Table Universelle",
+        "jetPotentiel": "Jet de Potentiel",
+        "progression": "Progression XP",
+        "ephemerides": "Éphémérides",
+        "maladresseMagie": "Maladresse Magie",
+        "maladresseAlchimie": "Maladresse Alchimie"
+      },
+      "settings": {
+        "showUntrainedSkills": {
+          "name": "Afficher les compétences sans points",
+          "hint": "Affiche toutes les compétences de la fiche Nephilim, même celles à 0 point (base seule). Désactivé par défaut pour garder le HUD lisible."
+        },
+        "showZeroOccultCircles": {
+          "name": "Afficher les cercles occultes à 0 %",
+          "hint": "Affiche les 9 cercles de Magie, Kabbale et Alchimie même lorsque leur score est à 0 %."
+        },
+        "showCthulhuHack": {
+          "name": "Afficher Sauvegardes & Ressources (Cthulhu Hack)",
+          "hint": "Affiche les groupes Sauvegardes (1d20) et Dés de Ressources (Torches, Bagou, Richesse, Respect) dans l'onglet Pentacle."
+        }
+      }
+    }
+  }
+}

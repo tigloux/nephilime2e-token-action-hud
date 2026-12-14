@@ -1,0 +1,19 @@
+/* Style dédié Token Action HUD pour Nephilim 2E (Or & Occulte) */
+.tah-style-nephilim2e {
+  --tah-background-color: rgba(18, 15, 22, 0.92);
+  --tah-button-background-color: rgba(34, 28, 42, 0.92);
+  --tah-button-border-primary-color: rgba(201, 162, 75, 0.45);
+  --tah-button-border-secondary-color: rgba(110, 84, 34, 0.55);
+  --tah-button-hover-background-color: rgba(62, 48, 28, 0.96);
+  --tah-button-hover-border-primary-color: #d9b45a;
+  --tah-button-hover-border-secondary-color: #8a6a2a;
+  --tah-button-hover-text-color: #fff6dc;
+  --tah-button-text-color: #efe7d6;
+  --tah-button-toggle-active-background-color: rgba(140, 102, 32, 0.92);
+  --tah-button-toggle-active-border-primary-color: #f0ca6b;
+  --tah-button-toggle-active-border-secondary-color: #a67c2e;
+  --tah-button-toggle-active-text-color: #fffaf0;
+  --tah-text-primary-color: #f2e8d5;
+  --tah-text-secondary-color: #d9b45a;
+  --tah-text-tertiary-color: #b79fd6;
+}

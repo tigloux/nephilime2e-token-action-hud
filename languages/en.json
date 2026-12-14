@@ -1,0 +1,62 @@
+{
+  "tokenActionHud": {
+    "nephilim2e": {
+      "tabs": {
+        "pentacle": "Pentacle",
+        "competences": "Skills",
+        "combat": "Combat",
+        "occulte": "Occult",
+        "equipement": "Gear",
+        "utility": "Utility"
+      },
+      "groups": {
+        "kaElements": "Ka & Pentacle",
+        "caracteristiques": "Attributes",
+        "sauvegardes": "Saves (1d20)",
+        "ressources": "Resource Dice",
+        "favoris": "Favorites ★",
+        "competencesHumain": "NPC Skills",
+        "armes": "Weapons",
+        "armures": "Armor & Protections",
+        "defense": "Defense & Health",
+        "cerclesOccultes": "Occult Circles",
+        "sortileges": "Magic — Spells",
+        "invocations": "Kabbalah — Invocations",
+        "formules": "Alchemy — Formulas",
+        "incarnations": "Past Incarnations",
+        "equipements": "Gear & Focus",
+        "outilsNephilim": "Nephilim Tools",
+        "activeEffects": "Active Effects",
+        "utility": "Combat & Token"
+      },
+      "actions": {
+        "initiative": "Initiative",
+        "endTurn": "End Turn",
+        "toggleVisibility": "Visibility",
+        "resistanceDouleur": "Pain Resistance",
+        "resoudreDommages": "Resolve Damage",
+        "resetAlchimieJour": "New Day (Alchemy)",
+        "tableUniverselle": "Universal Table",
+        "jetPotentiel": "Potential Roll",
+        "progression": "XP Progression",
+        "ephemerides": "Ephemeris",
+        "maladresseMagie": "Magic Fumble",
+        "maladresseAlchimie": "Alchemy Fumble"
+      },
+      "settings": {
+        "showUntrainedSkills": {
+          "name": "Show Untrained Skills",
+          "hint": "Display all Nephilim skills even when no points are invested (base only). Disabled by default for a cleaner HUD."
+        },
+        "showZeroOccultCircles": {
+          "name": "Show 0% Occult Circles",
+          "hint": "Display all 9 Magic, Kabbalah, and Alchemy circles even when their score is 0%."
+        },
+        "showCthulhuHack": {
+          "name": "Show Saves & Resource Dice (Cthulhu Hack)",
+          "hint": "Display the Saves (1d20) and Resource Dice groups in the Pentacle tab."
+        }
+      }
+    }
+  }
+}
