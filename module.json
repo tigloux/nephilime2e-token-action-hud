@@ -64,5 +64,8 @@
       "name": "English",
       "path": "languages/en.json"
     }
-  ]
+  ],
+  "url": "https://github.com/tigloux/nephilim2e-token-action-hud",
+  "manifest": "https://github.com/tigloux/nephilim2e-token-action-hud/releases/latest/download/system.json",
+  "download": "https://github.com/tigloux/nephilim2e/releases/latest/download/nephilim2e.zip"
 }
