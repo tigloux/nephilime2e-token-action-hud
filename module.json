@@ -2,7 +2,7 @@
   "id": "nephilime2e-token-action-hud",
   "title": "Token Action HUD for Nephilim 2E",
   "description": "Barre d'actions repositionnable Token Action HUD pour le système Nephilim 2e Édition sous Foundry VTT V14 (Pentacle, Compétences, Sciences Occultes, Combat, Cthulhu Hack et Utilitaires).",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
